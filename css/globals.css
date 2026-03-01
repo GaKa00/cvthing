@@ -1,0 +1,44 @@
+ body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    grid-template-rows: auto 1fr auto;
+}
+
+nav {
+    display: flex;
+  
+    padding: 1rem;
+    background-color: #333;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 1rem;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+
+nav a:first-child {
+    margin-right: auto;
+}
+
+
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #333;
+    color: #fff;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+footer p {
+    cursor: pointer;
+    margin: 0;
+}

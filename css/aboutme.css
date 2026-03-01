@@ -1,0 +1,40 @@
+
+.aboutme-section {
+    display: flex;
+    flex-direction: row; 
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.aboutme-section img {
+    flex: 2; 
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+
+.aboutme-section div {
+    flex: 1;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .aboutme-section {
+        flex-direction: column; 
+        padding: 20px;
+        text-align: center;
+    }
+
+    .aboutme-section img {
+        flex: none;
+        width: 100%;
+        max-width: 400px; 
+    }
+}
