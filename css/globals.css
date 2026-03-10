@@ -1,44 +1,135 @@
- body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    background-color: #f4f4f4;
-    grid-template-rows: auto 1fr auto;
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  grid-template-rows: auto 1fr auto;
 }
 
 nav {
-    display: flex;
-  
-    padding: 1rem;
-    background-color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background-color: #333;
+}
+
+nav ul {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: flex;
 }
 
 nav a {
-    color: #fff;
-    text-decoration: none;
-    margin-right: 1rem;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  transition: background 120ms ease-in-out;
 }
+
 nav a:hover {
-    text-decoration: underline;
+  background-color: rgba(255, 255, 255, 0.15);
 }
 
-nav a:first-child {
-    margin-right: auto;
+nav a.active {
+  text-decoration: underline;
 }
-
-
 
 footer {
-    text-align: center;
-    padding: 1rem;
-    background-color: #333;
-    color: #fff;
-    position: fixed;
-    width: 100%;
-    bottom: 0;
+  text-align: center;
+  padding: 1rem;
+  background-color: #333;
+  color: #fff;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
 }
 
 footer p {
-    cursor: pointer;
-    margin: 0;
+  cursor: pointer;
+  margin: 0;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  z-index: 999;
+}
+
+.modal.open {
+  display: flex;
+}
+
+.modal-dialog {
+  background: #fff;
+  border-radius: 8px;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: #333;
+  color: #fff;
+}
+
+.modal-close {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font-size: 1.25rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.modal-body {
+  padding: 1rem;
+  color: #111;
+}
+
+.easter-egg-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.easter-egg-form input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.easter-egg-form button {
+  padding: 0.5rem 0.75rem;
+  border: none;
+  background: #333;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.easter-egg-result {
+  margin-top: 0.75rem;
+  padding: 0.5rem;
+  border-radius: 4px;
+  color: #fff;
+  min-height: 1.5rem;
 }
